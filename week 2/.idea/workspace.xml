@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5182b038-9328-4325-985d-dc537b95e1af" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/520-coa2025-programming02/src/main/java/cpu/alu/ALU.java" beforeDir="false" afterPath="$PROJECT_DIR$/520-coa2025-programming02/src/main/java/cpu/alu/ALU.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/520-coa2025-programming02/src/test/java/cpu/alu/ALUDivTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/520-coa2025-programming02/src/test/java/cpu/alu/ALUDivTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/520-coa2025-programming02/src/test/java/cpu/alu/ALUSubTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/520-coa2025-programming02/src/test/java/cpu/alu/ALUSubTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\programming\java\apache-maven-3.9.9-bin\apache-maven-3.9.9" />
+        <option name="localRepository" value="D:\programming\java\apache-maven-3.9.9-bin\apache-maven-3.9.9\repo" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\programming\java\apache-maven-3.9.9-bin\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="33JesFzzEQkRvaJPY5TZ83awSzw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.ALUAddTest.AddTest1.executor": "Run",
+    "JUnit.ALUDivTest.DivExceptionTest1.executor": "Run",
+    "JUnit.ALUDivTest.DivNegPosWithRemainder.executor": "Run",
+    "JUnit.ALUDivTest.DivSpecialTest.executor": "Run",
+    "JUnit.ALUDivTest.DivTest1.executor": "Run",
+    "JUnit.ALUDivTest.executor": "Run",
+    "JUnit.ALUMulTest.MulTest1.executor": "Run",
+    "JUnit.ALUSubTest.SubTest1.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "pre__for__ex",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/courses/2-1/coa/week 3/3fed501b446949479ef54c35f21a9dfa",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Global Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "MavenSettings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.ALUDivTest">
+    <configuration name="ALUDivTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="2025" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cpu.alu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cpu.alu" />
+      <option name="MAIN_CLASS_NAME" value="cpu.alu.ALUDivTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ALUDivTest.DivNegPosWithRemainder" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="2025" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cpu.alu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cpu.alu" />
+      <option name="MAIN_CLASS_NAME" value="cpu.alu.ALUDivTest" />
+      <option name="METHOD_NAME" value="DivNegPosWithRemainder" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ALUDivTest.DivSpecialTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="2025" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cpu.alu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cpu.alu" />
+      <option name="MAIN_CLASS_NAME" value="cpu.alu.ALUDivTest" />
+      <option name="METHOD_NAME" value="DivSpecialTest" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ALUDivTest.DivTest1" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="2025" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cpu.alu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cpu.alu" />
+      <option name="MAIN_CLASS_NAME" value="cpu.alu.ALUDivTest" />
+      <option name="METHOD_NAME" value="DivTest1" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ALUMulTest.MulTest1" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="2025" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cpu.alu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cpu.alu" />
+      <option name="MAIN_CLASS_NAME" value="cpu.alu.ALUMulTest" />
+      <option name="METHOD_NAME" value="MulTest1" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ALUDivTest" />
+        <item itemvalue="JUnit.ALUDivTest.DivSpecialTest" />
+        <item itemvalue="JUnit.ALUDivTest.DivTest1" />
+        <item itemvalue="JUnit.ALUDivTest.DivNegPosWithRemainder" />
+        <item itemvalue="JUnit.ALUMulTest.MulTest1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.17011.79" />
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-IU-241.17011.79" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5182b038-9328-4325-985d-dc537b95e1af" name="Changes" comment="" />
+      <created>1740071899588</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1740071899588</updated>
+      <workItem from="1759039808858" duration="5601000" />
+      <workItem from="1759048757165" duration="3394000" />
+      <workItem from="1759065213142" duration="9675000" />
+      <workItem from="1766412963153" duration="1653000" />
+      <workItem from="1766449211756" duration="5961000" />
+      <workItem from="1766473768604" duration="17000" />
+      <workItem from="1766750748188" duration="2360000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
